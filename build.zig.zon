@@ -1,0 +1,7 @@
+.{
+    .name = .openail3,
+    .version = "0.1.0",
+    .fingerprint = 0x4cbecfe4d8e33f84,
+    .minimum_zig_version = "0.17.0",
+    .paths = .{ "build.zig", "build.zig.zon", "src", "vendor", "README.md", "LICENSE" },
+}
